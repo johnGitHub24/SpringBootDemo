@@ -1,0 +1,5 @@
+{
+  "name": "eos-ui-smoke-puppeteer",
+  "private": true,
+  "dependencies": { "puppeteer": "24.42.0" }
+}
